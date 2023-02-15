@@ -14,6 +14,6 @@
 
 1. Пуск --> Панель управления --> Программы и компоненты --> Включение и отключение компонентов Windows (Control Panel\All Control Panel Items\Programs and Features\Turn Windows features on or off), активировать галочку Подсистема Windows для Linux (Windows Subsystem for Linux), нажать кнопку ОК, и перезагрузить компьютер.
 
-2. Открыть Microsoft Store, в поиске ввести слово “Linux” и установить, например, Ubuntu 22.04.1 LTS. У вас меню пуска появляется Ubuntu и создаётся файловая система, которую можно открывать в проводнике: Linux --> Ubuntu 22.04.
+2. Открыть Microsoft Store, в поиске ввести слово “Linux” и установить, например, Ubuntu 22.04.1 LTS. В меню пуска появляется Ubuntu и создаётся файловая система, которую можно открывать в проводнике: Linux --> Ubuntu 22.04.
 
 3. Установите HunSpell: `sudo apt-get install hunspell`.
