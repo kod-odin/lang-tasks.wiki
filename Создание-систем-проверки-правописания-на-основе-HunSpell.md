@@ -56,4 +56,23 @@
 
 ### Создание модуля для LibreOffice / OpenOffice
 
-Изучите наш модуль [mrj_spell.oxt](https://github.com/kod-odin/lang-tasks/tree/main/libreoffice).
+Изучите наш модуль [mrj_spell.oxt](https://github.com/kod-odin/lang-tasks/tree/main/libreoffice). Файл `mrj_spell.oxt` переименуйте в `mrj_spell.zip`. Распакуйте архив. В папке `mrj_spell` вы увидите следующие файлы:
+
+`META-INF\manifest.xml` – этот файл не редактируем.
+
+`description.xml` – редактируем в Notepad++ под себя.
+
+`dictionaries.xcu` – редактируем в Notepad++ под себя.
+
+`hill_mari.aff` – aff-файл, он у вас будет называться по-другому.
+
+`hill_mari.dic` – dic-файл, он у вас будет называться по-другому.
+
+hyph_mari.dic – в этом файле правила для расстановки мягких переносов, она пока не сделана, тут находится в качестве "рыбы".
+
+`icon.png` – картинка размером 50х50 для иконки модуля.
+
+`manifest.xml` – этот файл не редактируем.
+
+
+
